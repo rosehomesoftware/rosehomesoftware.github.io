@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- Where a link shared from DriftTV leads when the app isn't installed; with the app, the link opens the app instead
+     (.well-known/apple-app-site-association). What the app needs stands after the # of the link, which browsers don't
+     send, and this page must never read it: no script here (_headers forbids it). Links already sent lead here for good.
+     When DriftTV is in the App Store: replace steps 1 and 2 with one step that leads there. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open in DriftTV</title>
+<meta name="description" content="Tap to open in DriftTV, or to get the app.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Open in DriftTV">
+<meta property="og:description" content="Tap to open in DriftTV, or to get the app.">
+<meta property="og:image" content="https://rosehomesoftware.com/assets/drifttv.png">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<main><div class="wrap">
+<img class="icon big" src="/assets/drifttv.png" alt="" width="104" height="104">
+<h1>First, get DriftTV</h1>
+<p class="lead">Someone shared their movies and shows with you. You watch them in the DriftTV app, on an iPhone or iPad.</p>
+<ol class="steps">
+<li><h2>Get TestFlight</h2>
+<p>Apple&rsquo;s free app that DriftTV comes through for now.</p>
+<p><a class="button" href="https://apps.apple.com/app/testflight/id899247664">Get TestFlight</a></p></li>
+<li><h2>Get DriftTV</h2>
+<p>Once TestFlight is installed, come back here and tap this. Then tap Accept and Install.</p>
+<!-- TestFlight's public link (https://testflight.apple.com/join/...) goes in this href. -->
+<p><a class="button" href="/drifttv/support/">Get DriftTV</a></p></li>
+<li><h2>Tap the link you were sent again</h2>
+<p>It now opens DriftTV. Sign in with the name and password you were given.</p></li>
+</ol>
+<h2>Already have DriftTV?</h2>
+<p>Go back to the message, hold your finger on the link and choose Open in DriftTV.</p>
+<p class="meta">DriftTV needs iOS or iPadOS 26 or later. On a computer? Open the link on your iPhone or iPad.</p>
+</div></main>
+<footer><div class="wrap">Rose Home Software &middot; <a href="/drifttv/support/">Support</a> &middot; <a href="/drifttv/privacy/">DriftTV privacy policy</a></div></footer>
+</body>
+</html>

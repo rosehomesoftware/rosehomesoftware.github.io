@@ -10,6 +10,8 @@ The website of Rose Home Software: a page, a privacy policy and a support page f
 - **Passkeys:** `.well-known/apple-app-site-association` names the apps that may use passkeys here. Each app uses its own address
   of this same site (Stenobook: `stenobook.rosehomesoftware.com`). Never remove an app or an address from it: people could no
   longer sign in with their passkeys.
+- **Links shared from DriftTV** lead to `drifttv/open/`; the same file's `applinks` makes them open the app. People keep those
+  links: never move the page or remove that entry. The link's part after the `#` holds someone's server: no script on that page.
 - **Never:** put anything private in this repository, it is public: no keys, no addresses, no personal details that aren't on the site already.
 
 ## How work is run
